@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scoped-publish"
+version = "0.1.0"
+description = "Publish a static folder into one scoped remote folder over FTP/FTPS, safely."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["ftp", "ftps", "deploy", "static-site", "hosting", "landing-page"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Environment :: Console",
+  "Topic :: System :: Software Distribution",
+]
+
+[project.scripts]
+scoped-publish = "scoped_publish:main"
+
+[tool.setuptools]
+py-modules = ["scoped_publish"]
